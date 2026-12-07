@@ -62,6 +62,17 @@
  footer .wrap>span:last-child{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 16px}
  footer a{margin-left:0}
 }
+/* Consistent mobile homepage alignment; long About copy stays left-aligned. */
+@media(max-width:760px){
+ .hero .wrap>div:first-child,#projects>.wrap,.card .content,.game-showcase,.featured-copy,.about .wrap>div:first-child,.service-panel{text-align:center}
+ .hero .lead,#projects .sub{margin-inline:auto}
+ .hero .btn{justify-content:center}
+ .card .content a{align-self:center}
+ .about .wrap>div:last-child{text-align:left}
+ .service-panel{grid-template-columns:minmax(0,1fr);justify-items:center}
+ .service-panel .btn{grid-column:1}
+ .service-panel p{margin-inline:auto}
+}
 </style><meta content="WebLorosae | Independent Digital Creative Studio" property="og:title"/><meta content="Creating digital experiences inspired by our roots. Music, gaming and web development." property="og:description"/><meta content="website" property="og:type"/><link rel="canonical" href="https://weblorosae.com.au/"/>
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <meta property="og:url" content="https://weblorosae.com.au/"/>
