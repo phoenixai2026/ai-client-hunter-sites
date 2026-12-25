@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;background:#170e10;color:#fff5df;font:16px system-ui,sans-serif;text-align:center;min-height:100svh;display:grid;place-items:center;position:relative;isolation:isolate}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(#16080d66,#130b0dfc 90%),var(--cover) center/cover;filter:blur(38px);z-index:-1;opacity:.76}
+main{width:min(92vw,398px);padding:24px 0}
+header,small{font-size:11px;letter-spacing:.26em;font-weight:650;text-transform:uppercase;color:#ffdfaa}
+header{margin-bottom:20px;display:flex;align-items:center;gap:12px;justify-content:center}
+header:before,header:after{content:"";width:44px;height:10px;background:linear-gradient(#eac88c,#eac88c) center/100% 1px no-repeat}
+img{width:min(65vw,34svh,295px);height:auto;aspect-ratio:1;border-radius:9px;box-shadow:0 14px 36px #0a030573;outline:1px solid #fff3}
+h1{font:normal clamp(33px,8vw,42px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:17px 0 8px;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}
+section{display:grid;gap:10px;margin:22px 0}
+section a{display:flex;align-items:center;gap:12px;text-decoration:none;background:#fff8ee;color:#201618;padding:12px 17px;border-radius:12px;min-height:58px;font-weight:650;transition:transform .16s}
+section a:hover{transform:translateY(-2px);background:white}
+svg{width:29px;height:29px}
+span{margin-left:auto;font-size:13px;font-weight:550;color:#604330}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:0 17px;font-size:13px}
+nav a,footer a{padding:12px 0;display:inline-block}
+footer{font-size:12px;color:#d8bfa6}
+a:focus-visible{outline:3px solid #ffc76d;outline-offset:3px}
+@media(min-width:850px) and (min-height:500px){main{width:min(89vw,940px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8%}img{width:100%}header{margin:0}h1{font-size:48px;margin:20px 0 12px}}
+@media(max-width:849px),(max-height:499px){img{display:block;margin:0 auto 21px}} span:after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:1.6px 1.6px 0 0;transform:rotate(45deg);margin:0 1px 1px 8px}
