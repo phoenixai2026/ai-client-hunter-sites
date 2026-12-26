@@ -23,8 +23,8 @@ window.releases = {
     "cover": "/images/amor-de-timor-release.webp",
     "presave": "",
     "youtube": "https://www.youtube.com/watch?v=PPJZ_vidM4U",
-    "spotify": "",
-    "apple": ""
+    "spotify": "https://open.spotify.com/album/0Yip6VdjESfDyAIMYohNII",
+    "apple": "https://music.apple.com/us/album/amor-de-timor-single/6839894026"
   },
   "timor-forever-in-my-heart": {
     "title": "Timor Forever in My Heart",
