@@ -92,6 +92,73 @@
 @media(max-width:760px){.contact-actions{align-self:center;width:100%}}
 #amor-de-timor{scroll-margin-top:90px}
 @media(min-width:761px){.featured{grid-template-columns:clamp(210px,24vw,260px) 1fr}.featured img{height:auto;aspect-ratio:1;object-fit:contain}}
+/* Desktop homepage */
+@media (min-width:761px) {
+  .wrap {width:min(1160px,92%)}
+  .nav {min-height:68px}
+  .hero {padding:clamp(32px,4vw,54px) 0}
+  .hero .wrap {grid-template-columns:1.4fr 1fr;gap:5%}
+  .art {width:min(100%,388px);justify-self:center;border-radius:22px}
+  h1 {font-size:clamp(38px,5vw,64px);line-height:1.04;letter-spacing:-.052em;margin:14px 0 20px}
+  h1 span {display:block}
+  .lead {font-size:17px;max-width:56ch;margin-bottom:22px}
+  .btn {font-size:14px;padding:11px 20px}
+  .hero-actions {display:flex;gap:10px;flex-wrap:wrap}
+  .btn.secondary {margin:0}
+  .btn:hover {background:var(--ink);color:white}
+  .strip .wrap {padding:13px 0;font-size:12px}
+  .section {padding:48px 0}
+  .section h2 {font-size:clamp(32px,3.5vw,44px)}
+  #projects>.wrap {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}
+  #projects>.wrap>:not(.featured) {grid-column:1/-1}
+  #projects h2 {margin-bottom:8px}
+  .sub {max-width:none;margin-bottom:22px}
+  .visual.music,.visual.game {height:208px;position:relative;isolation:isolate}
+  .visual::before {content:"";position:absolute;inset:-24px;z-index:-1;background:center/cover;filter:blur(20px) brightness(.52)}
+  .music::before {background-image:url(images/lorosae-legends-emblem.webp)}
+  .game::before {background-image:url(images/lorosae-legends-mahjong-title.webp)}
+  .visual.music img {width:178px;height:178px;border-radius:50%}
+  .visual.game img {width:auto;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+  .content {padding:20px 24px}
+  .card h3 {margin:6px 0}
+  .card p,.featured p,.social-panel p {font-size:15px}
+  .card p {margin-bottom:14px}
+  .card a,.featured a {text-underline-offset:4px;text-decoration-thickness:1px}
+  .card a:hover,.featured a:hover {text-decoration-color:var(--orange);text-decoration-thickness:2px}
+  .card a+a {margin-top:6px}
+  .social-panel {padding:18px 24px;background:transparent;border-width:1px 0;border-radius:0}
+  .game-showcase {display:grid;grid-template-columns:1fr 1.85fr;grid-template-rows:1fr auto auto 1fr;column-gap:32px;padding:30px;background:#15392f;color:white}
+  .game-showcase .tag {align-self:end;color:#ffb075}
+  .game-showcase h3 {font-size:clamp(26px,2.8vw,36px);margin:12px 0}
+  .game-showcase p {color:#e0ece6;margin:0}
+  .game-screens {grid-column:2;grid-row:1/5;gap:16px;width:100%;max-width:630px}
+  .game-screens img {aspect-ratio:420/904;object-fit:contain;border:none}
+  .game-screens figcaption {color:white;margin-top:6px}
+  .game-note {text-align:left;margin-top:14px!important}
+  .featured {grid-template-columns:36% 1fr;gap:18px;padding:18px}
+  .featured img {border-radius:12px}
+  .featured-copy {padding:0}
+  .featured h3 {font-size:24px;line-height:1.15}
+  .featured p {margin-bottom:10px;line-height:1.45}
+  .featured-copy>div {justify-content:flex-start!important;gap:6px 15px!important}
+  .featured a {font-size:13px}
+  .about p {font-size:16px;margin:10px 0}
+  .web-services {padding-top:36px}
+  .service-panel {padding:22px 26px}
+  .contact {padding:36px 0}
+  .contact h2,.service-panel h2 {font-size:28px}
+  .contact p {margin:6px 0 0}
+  footer {padding:22px 0}
+}
+@media (min-width:761px) and (max-width:1050px) {
+  .featured {grid-template-columns:1fr;align-content:start}
+  .featured img {max-width:210px;justify-self:center}
+  .game-showcase {padding:20px;column-gap:20px;grid-template-columns:1fr 1.55fr}
+  .game-screens {align-self:center;gap:8px}
+  .service-panel {grid-template-columns:54px 1fr}
+  .service-panel .btn {grid-column:2;justify-self:start}
+  .social-panel {justify-content:center;text-align:center}
+}
 </style><meta content="WebLorosae | Lorosae Legends Music &amp; Mobile Games" property="og:title"/><meta content="WebLorosae is the independent Australian studio behind Lorosae Legends. Our original music and mobile games draw on the culture and landscapes of Timor-Leste." property="og:description"/><meta content="website" property="og:type"/><link rel="canonical" href="https://weblorosae.com.au/"/>
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <meta property="og:url" content="https://weblorosae.com.au/"/>
