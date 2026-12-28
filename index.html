@@ -136,7 +136,11 @@
   .social-panel {order:2;background:none;border:0;padding:8px 0;margin:10px 0 0;text-align:left}
   .about p {font-size:16px;margin:10px 0}
   .web-services {padding-top:36px}
-  .service-panel {padding:22px 26px}
+  .about .wrap,.service-panel,.contact .wrap {display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+  .about .wrap {max-width:750px;gap:0}
+  .about p,.service-panel p {text-wrap:balance}
+  .service-panel {padding:30px 26px}
+  .service-icon {display:none}
   .contact {padding:36px 0}
   .contact h2,.service-panel h2 {font-size:28px}
   .contact p {margin:6px 0 0}
@@ -145,8 +149,6 @@
 @media (min-width:761px) and (max-width:1020px) {
   .featured-copy>div {flex-direction:column}
   .social-panel {justify-content:center;text-align:center;flex-direction:column}
-  .service-panel {grid-template-columns:1fr auto}
-  .service-icon {display:none}
   h1 {font-size:4.35vw}
   .hero-actions .btn {padding:10px 14px}
 }
